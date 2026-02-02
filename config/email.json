@@ -2,11 +2,11 @@
   "smtp_host": "smtp.gmail.com",
   "smtp_port": 587,
   "use_tls": true,
-  "username": "user@gmail.com",
-  "password_env": "VEILLE_SMTP_PASSWORD",
-  "from_address": "user@gmail.com",
+  "username": "tristan@polaria.ai",
+  "password_env": "TNbr_1995!!!POLARIA",
+  "from_address": "tristan@polaria.ai",
   "to_addresses": [
-    "destinataire@gmail.com"
+    "tristanbrehier@gmail.com"
   ],
   "subject": "Veille institutionnelle quotidienne"
 }
