@@ -1,0 +1,45 @@
+{
+  "sources": [
+    {
+      "name": "Journal Officiel",
+      "type": "rss",
+      "url": "https://www.legifrance.gouv.fr/jorf/jo/rss",
+      "tags": ["loi", "décret", "arrêté"]
+    },
+    {
+      "name": "Assemblée nationale",
+      "type": "rss",
+      "url": "https://www.assemblee-nationale.fr/dyn/feeds/rss/derniers-documents",
+      "tags": ["proposition de loi", "projet de loi", "amendement"]
+    },
+    {
+      "name": "Sénat",
+      "type": "rss",
+      "url": "https://www.senat.fr/rss/rapports.rss",
+      "tags": ["rapport", "proposition de loi", "amendement"]
+    },
+    {
+      "name": "Ministères",
+      "type": "rss",
+      "url": "https://www.gouvernement.fr/rss",
+      "tags": ["collectivités", "urbanisme", "mobilité", "logement"]
+    }
+  ],
+  "detection_keywords": [
+    "collectivités",
+    "intercommunalité",
+    "métropole",
+    "urbanisme",
+    "mobilité",
+    "logement",
+    "aménagement",
+    "politique de la ville",
+    "transition écologique",
+    "transport public"
+  ],
+  "article_markers": ["Article", "Art."],
+  "summary": {
+    "max_items": 15,
+    "max_key_articles": 6
+  }
+}
