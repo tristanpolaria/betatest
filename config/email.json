@@ -1,0 +1,12 @@
+{
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "use_tls": true,
+  "username": "tristan@polaria.ai",
+  "password_env": "",
+  "from_address": "tristan@polaria.ai",
+  "to_addresses": [
+    "tristanbrehier@gmail.com"
+  ],
+  "subject": "Veille institutionnelle quotidienne"
+}
